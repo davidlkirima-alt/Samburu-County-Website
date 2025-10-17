@@ -1,0 +1,173 @@
+/* ============ Global Styles ============ */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+h1, h2, h3 {
+    color: #c62828; /* Matonyok red tone */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section {
+    padding: 60px 10%;
+}
+
+/* ============ Header ============ */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    color: #ffffff;
+    padding: 15px 10%;
+}
+
+.logo img {
+    width: 100px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #ffffff;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #4fc3f7; /* soft blue hover */
+}
+
+/* ============ Hero Section ============ */
+#hero {
+    background: url('../images/Matonyok\ Beekeepers.png') center/cover no-repeat;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+    position: relative;
+}
+
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.hero-buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 12px 24px;
+    margin: 5px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn.primary {
+    background-color: #c62828;
+    color: #ffffff;
+}
+
+.btn.secondary {
+    background-color: #4fc3f7;
+    color: #000000;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* ============ Leadership Section ============ */
+.leadership .leaders {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.leader-card {
+    width: 280px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.leader-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ============ Services Section ============ */
+.services .service-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fafafa;
+    border-left: 5px solid #c62828;
+    padding: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* ============ Projects Section ============ */
+.projects .project-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* ============ Footer ============ */
+footer {
+    background-color: #000;
+    color: #fff;
+    padding: 40px 10%;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.socials a {
+    display: block;
+    color: #4fc3f7;
+    margin: 5px 0;
+}
+
+.map img {
+    width: 100%;
+    max-width: 400px;
+    margin-top: 20px;
+}
+
+footer p {
+    margin-top: 20px;
+    font-size: 0.9em;
+    opacity: 0.7;
+}
